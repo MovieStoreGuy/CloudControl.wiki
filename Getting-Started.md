@@ -1,4 +1,3 @@
-# Getting setup 
 To be able to use this project effectively, we need to set up a few things in order for it to work. Having a ready to go CI would also be of benefit.
 
 ## Google Cloud Platform (GCP)
