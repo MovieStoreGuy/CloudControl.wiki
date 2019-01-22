@@ -5,6 +5,8 @@ In order to use the GCP component of this project, you will need an (service) ac
 
 ## Amazon Web Services (AWS)
 To be able to use the AWS component of this project, you will need to create an account that has access to the IAM resources. I would recommend following this [intro doc](https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-started_create-admin-group.html) to get started. You will need the access key and secret key for the account you create.
+
+I would also strongly advocate for the use of federated user access to reduce any manual effort to manage passwords.
   
 # Recommend Usage
 The best way to use this project would be to create a (private) fork of this project in order to store all the yaml definitions. Alternatively, create a new git repo that only contains the yaml definitions for the given providers and projects.
