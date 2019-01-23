@@ -1,0 +1,4 @@
+- [Home](https://github.com/MovieStoreGuy/CloudControl/wiki)
+- [Design Rationale](https://github.com/MovieStoreGuy/CloudControl/wiki/Design-Decisions)
+- [Getting Started](https://github.com/MovieStoreGuy/CloudControl/wiki/Getting-Started)
+  - [Google Cloud Platform Indepth](https://github.com/MovieStoreGuy/CloudControl/wiki/Indepth-Google-Cloud-Platform)
