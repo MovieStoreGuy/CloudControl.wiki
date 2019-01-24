@@ -1,4 +1,5 @@
 - [Home](https://github.com/MovieStoreGuy/CloudControl/wiki)
 - [Design Rationale](https://github.com/MovieStoreGuy/CloudControl/wiki/Design-Decisions)
 - [Getting Started](https://github.com/MovieStoreGuy/CloudControl/wiki/Getting-Started)
-  - [GCP Indepth](https://github.com/MovieStoreGuy/CloudControl/wiki/Indepth-Google-Cloud-Platform)
+  - [GCP In Depth](https://github.com/MovieStoreGuy/CloudControl/wiki/Indepth-Google-Cloud-Platform)
+  - [AWS In Depth](https://github.com/MovieStoreGuy/CloudControl/wiki/Indepth-Amazon-Web-Services)
